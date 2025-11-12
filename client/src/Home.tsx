@@ -16,7 +16,7 @@ import {
   transpose,
   determinant,
   createEmptyMatrix,
-} from "@/lib/matrixOperations";
+} from "./matrixOperations";
 
 export default function Home() {
   const [size, setSize] = useState<MatrixSize>(3);
